@@ -28,6 +28,6 @@
     "prettier": "3.9.10",
     "typescript": "~6.0.0",
     "typescript-eslint": "8.72.1",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   }
 }
